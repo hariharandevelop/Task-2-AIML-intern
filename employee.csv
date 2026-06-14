@@ -1,0 +1,31 @@
+Employee_ID,Name,Department,Salary,Experience,Performance,City
+101,Arjun,Data Analyst,45000,2,Good,Chennai
+102,Priya,AI Engineer,70000,4,Excellent,Coimbatore
+103,Kavin,Developer,55000,3,Average,Madurai
+104,Divya,ML Engineer,80000,5,Excellent,Chennai
+105,Rahul,Tester,40000,1,Good,Salem
+106,Keerthana,Data Scientist,90000,6,Excellent,Trichy
+107,Sanjay,Developer,60000,4,Good,Chennai
+108,Harini,AI Engineer,75000,5,Excellent,Coimbatore
+109,Naveen,Tester,42000,2,Average,Salem
+110,Vishal,Data Analyst,50000,3,Good,Chennai
+111,Meena,ML Engineer,85000,6,Excellent,Madurai
+112,Surya,Developer,62000,4,Good,Trichy
+113,Aarthi,Data Scientist,92000,7,Excellent,Chennai
+114,Ajith,Tester,41000,2,Average,Salem
+115,Dinesh,AI Engineer,78000,5,Excellent,Coimbatore
+116,Lavanya,Developer,64000,4,Good,Chennai
+117,Bharath,Data Analyst,53000,3,Good,Trichy
+118,Rekha,ML Engineer,88000,7,Excellent,Chennai
+119,Manoj,Tester,43000,2,Average,Madurai
+120,Kavya,Data Scientist,95000,8,Excellent,Coimbatore
+121,Vinoth,Developer,66000,5,Good,Salem
+122,Deepika,AI Engineer,79000,5,Excellent,Chennai
+123,Praveen,Tester,45000,2,Good,Trichy
+124,Nithya,Data Analyst,56000,4,Good,Madurai
+125,Ramesh,ML Engineer,91000,8,Excellent,Chennai
+126,Harish,Developer,68000,5,Excellent,Coimbatore
+127,Sneha,Data Scientist,98000,9,Excellent,Salem
+128,Akash,Tester,47000,3,Good,Chennai
+129,Janani,AI Engineer,81000,6,Excellent,Trichy
+130,Gokul,Developer,70000,6,Excellent,Madurai
